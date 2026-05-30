@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador Aleatorio numero</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+      @layer base {
+         :root {
+          @apply text-sm;
+           line-height: 1.5;
+         }
+      }
+    </style>
+</head>
+<body class="bg-[url('cat.jpg')] bg-cover bg-center bg-no-repeat w-full min-h-screen flex items-center justify-center p-4 sm:p-6 md:p-10">
+
+    <!-- Contenedor Principal con Grid -->
+    <main class="bg-gray-200 p-6 rounded-2xl shadow-2xl w-full max-w-md border border-slate-300">
+        
+        <!-- Encabezado -->
+        <header class="mb-6 text-center">
+            <h1 class="text-2xl font-bold text-violet-600 md:text-3xl italic">Generador Numérico</h1>
+            <p class="text-black font-bold text-xl mt-1">Obtén un número aleatorio instantáneo entre 501 y 600</p>
+        </header>
+
+        <!-- Cuadrícula CSS Grid estructurada verticalmente -->
+        <section class="grid grid-cols-1 gap-5">
+            
+            <!-- Bloque Superior: Formulario de Salida -->
+            <div class="flex flex-col">
+                <label for="inputResultado" class="block text-xl font-semibold text-black mb-2 text-left">Resultado Aleatorio:</label>
+                <input type="text" id="inputResultado" readonly class="w-full p-4 bg-slate-300 border border-slate-700 rounded-lg text-center text-green-600 font-bold text-2xl focus:outline-none tracking-wider" placeholder="---">
+            </div>
+
+            <!-- Bloque Inferior: Botón de acción (Abajo del Formulario) -->
+            <div class="flex flex-col">
+                <button id="btnGenerar" class="w-full bg-violet-600 hover:bg-orange-500 text-white font-bold py-4 px-4 rounded-lg transition duration-200 shadow-lg uppercase text-sm tracking-wider cursor-pointer">
+                    Generar Número
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Conexión al archivo JavaScript externo -->
+    <script src="./js/app.js"></script>
+</body>
+</html>
